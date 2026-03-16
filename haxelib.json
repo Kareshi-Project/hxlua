@@ -1,0 +1,25 @@
+{
+  "name": "hxlua",
+  "url": "https://github.com/Kareshi-Project/hxlua",
+  "license": "MIT",
+  "tags": [
+    "lua",
+    "scripting",
+    "bindings",
+    "cpp",
+    "hxcpp",
+    "modding"
+  ],
+  "description": "Lua bindings for Haxe allowing integration of Lua scripting into Haxe applications and game engines.",
+  "version": "1.0.0",
+  "releasenote": "Initial release of hxlua with Lua VM bindings and basic scripting support.",
+  "contributors": [
+    "Kareshi-Project",
+    "Brenninho"
+  ],
+  "dependencies": {
+    "hxcpp": "",
+    "linc_luajit": ""
+  },
+  "classPath": "src"
+}
